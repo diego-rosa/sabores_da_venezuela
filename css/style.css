@@ -584,8 +584,9 @@ h2 {
     justify-content: center;
 }
 
-div.ingredientes>div{
-   padding: 1%;
+.ingrediente-item {
+    flex: 1 1 24%;
+    padding: 1%;
 }
 
 .ingredientes h3 {
@@ -598,6 +599,16 @@ div.ingredientes>div{
 .ingredientes p {
     text-align: justify;
     margin-bottom: 10%;
+}
+
+@media (max-width: 900px) {
+    .ingredientes {
+        gap: 2%;
+    }
+
+    .ingrediente-item {
+        flex: 0 0 48%;
+    }
 }
 
 /*************************************/
@@ -658,6 +669,21 @@ div.bebidas>div{
 .bebidas p {
     text-align: justify;
     margin-bottom: 10%;
+}
+
+@media (max-width: 768px) {
+    .bebidas {
+        gap: 2%;
+    }
+
+    .bebida-item:first-child {
+        flex: 0 0 100%;
+    }
+
+    .bebida-item:nth-child(2),
+    .bebida-item:nth-child(3) {
+        flex: 0 0 48%;
+    }
 }
 
 /*************************************/
