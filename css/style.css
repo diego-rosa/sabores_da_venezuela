@@ -775,90 +775,254 @@ div.sobremesas>div{
 /*************************************/
 /************* FOOTER ****************/
 /*************************************/
-footer {
-    padding: 60px 20px 30px;
-    background-color: #000;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-moderno {
+  background: radial-gradient(circle at top right, #1e1912 0%, #0b0b0c 55%);
+  color: #f4f4f5;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 64px 24px 28px;
+}
+
+.footer-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.footer_form label{
     color: #FFFFFF;
 }
 
-/* Moldura do formulário*/
-.form-newsletter {
-    max-width: 550px;
-    border: 1px solid #000;
-    background-color: #fff;
-    padding: 25px;
-    margin-bottom: 40px;
-    color: #000;
-    margin: 0 auto;
+/* Coluna Esquerda */
+.footer-titulo {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin-bottom: 16px;
 }
 
-.campo-grupo {
-    margin-bottom: 18px;
+.footer-descricao {
+  color: #a1a1aa;
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 440px;
+  margin-bottom: 40px;
 }
 
-.campo-label {
-    display: block;
-    font-size: 0.9rem;
-    font-weight: bold;
-    color: #111;
-    margin-bottom: 6px;
+.footer-links {
+  display: flex;
+  gap: 48px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-/* Campos de entrada e Select */
-.campo-input,
-.campo-select {
-    width: 100%;
-    padding: 10px 12px;
-    font-size: 0.95rem;
-    border: 1px solid #111;
+.footer-links h4 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #e4e4e7;
+  margin-bottom: 14px;
 }
 
-/* Grade 2x2 para as opções com checkbox */
-.interesses {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    
+.footer-links ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
-.interesse-box {
+.footer-links a {
+  color: #a1a1aa;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+  display: inline-block;
+}
+
+.footer-links a:hover {
+  color: #f5b041;
+  transform: translateX(3px);
+}
+
+/* Card do Formulário (Dark Glass) */
+.footer-form-card {
+  background: rgba(24, 24, 27, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 16px;
+}
+
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-group label,
+.label-titulo {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #d4d4d8;
+  margin-bottom: 8px;
+}
+
+.input-group input[type="text"],
+.input-group input[type="email"],
+.input-group select {
+  width: 100%;
+  padding: 12px 14px;
+  background: #09090b;
+  border: 1px solid #27272a;
+  border-radius: 10px;
+  color: #fafafa;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-group input::placeholder {
+  color: #52525b;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #f5b041;
+  box-shadow: 0 0 0 3px rgba(245, 176, 65, 0.15);
+}
+
+/* Checkboxes estilo "Pílula/Card" */
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.checkbox-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #09090b;
+  border: 1px solid #27272a;
+  border-radius: 10px;
+  padding: 11px 14px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  color: #d4d4d8;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.checkbox-card:hover {
+  border-color: #3f3f46;
+  background: #121215;
+}
+
+/* Destaque automático quando marcado (CSS moderno :has) */
+.checkbox-card:has(input:checked) {
+  border-color: #f5b041;
+  background: rgba(245, 176, 65, 0.08);
+  color: #fff;
+}
+
+.checkbox-card input[type="checkbox"] {
+  accent-color: #f5b041;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* Botão Principal */
+.btn-assinar {
+  width: 100%;
+  margin-top: 20px;
+  padding: 8px;
+  background: #f5b041;
+  color: #111111;
+  font-size: 0.95rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btn-assinar:hover {
+  background: #f7be63;
+  transform: translateY(-1px);
+}
+
+.btn-assinar:active {
+  transform: translateY(0);
+}
+
+/* Barra Inferior */
+.footer-bottom {
+  max-width: 1140px;
+  margin: 48px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: #71717a;
+}
+
+.footer_social {
     display: flex;
-    align-items: center;
-    gap: 8px;
-    border: 1px solid #111;
-    padding: 10px 12px;
-    font-size: 0.88rem;
-    cursor: pointer;
 }
 
-/* Botão de envio */
-.btn-newsletter {
-    width: 100%;
-    padding: 14px;
-    background-color: #111;
-    color: #fff;
-    border: none;
-    font-size: 0.95rem;
-    font-weight: bold;
-    cursor: pointer;
-    margin-top: 5px;
-    transition: background-color 0.2s ease;
+.footer_social .social_item a{
+    margin: 8px;
 }
 
-.btn-newsletter:hover {
-    background-color: #333;
+.footer_social .social_item img{
+    width: 35px;
+    height: 35px;
 }
 
-.copyright {
+/* Responsividade para Tablet e Mobile */
+@media (max-width: 860px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .footer-descricao {
+    margin-bottom: 24px;
+  }
+}
+
+@media (max-width: 520px) {
+  .form-row,
+  .checkbox-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-form-card {
+    padding: 22px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
     text-align: center;
-    font-size: 0.85rem;
-    color: #FFF;
-    margin-top: 20px;
-}
-
-/* Ajuste mobile se a tela for muito estreita */
-@media (max-width: 480px) {
-    .interesses {
-        grid-template-columns: 1fr;
-    }
+  }
 }
