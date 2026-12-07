@@ -267,22 +267,22 @@
                 </div>
                 <div class="ingredientes">
                     <div class="ingrediente-item">
-                        <img src="img/tequenos.jpg" alt="Milho">
+                        <img src="img/pan.jpg" alt="Milho">
                         <h3>Farinha PAN</h3>
                         <p>Milho pré-cozido, base da arepa.</p>
                     </div>
                     <div class="ingrediente-item">
-                        <img src="img/tequenos.jpg" alt="Plátano">
+                        <img src="img/platano.jpg" alt="Plátano">
                         <h3>Plátano</h3>
                         <p>Banana-da-terra, frita ou assada.</p>
                     </div>
                     <div class="ingrediente-item">
-                        <img src="img/tequenos.jpg" alt="Queijo de Mão">
+                        <img src="img/caraotas.jpg" alt="Queijo de Mão">
                         <h3>Feijão preto</h3>
                         <p>Acompanha o Pabellón e o Dominó.</p>
                     </div>
                     <div class="ingrediente-item">
-                        <img src="img/tequenos.jpg" alt="Feijão Preto">
+                        <img src="img/queso.jpg" alt="Feijão Preto">
                         <h3>Queijo llanero</h3>
                         <p>Queijo fresco e salgado das planícies.</p>
                     </div>
@@ -297,19 +297,19 @@
                 </div>
                 <div class="bebidas">
                     <div class="bebida-item">
-                        <img src="img/tequenos.jpg" alt="Cocada">
+                        <img src="img/cocada.jpg" alt="Cocada">
                         <h3>Cocada</h3>
                         <p>Doce ou bebida cremosa de coco.</p>
                     </div>
                     <div class="bebida-item">
-                        <img src="img/tequenos.jpg" alt="Cocada">
-                        <h3>Cocada</h3>
-                        <p>Doce ou bebida cremosa de coco.</p>
+                        <img src="img/papelon.jpg" alt="Papelon">
+                        <h3>Papelon</h3>
+                        <p>Feita com azucar e mel de avelha.</p>
                     </div>
                     <div class="bebida-item">
-                        <img src="img/tequenos.jpg" alt="Cocada">
-                        <h3>Cocada</h3>
-                        <p>Doce ou bebida cremosa de coco.</p>
+                        <img src="img/chicha.jpg" alt="Chicha">
+                        <h3>Chicha</h3>
+                        <p>Doce ou bebida cremosa de Leite.</p>
                     </div>
                 </div>
             </div>
@@ -322,17 +322,17 @@
                 </div>
                 <div class="sobremesas">
                     <div class="sobremesa-item">
-                        <img src="img/tequenos.jpg" alt="Cocada">
-                        <h3>Quesilo</h3>
-                        <p>Quesilo - Clique para ampliar</p>
+                        <img src="img/quesillo.jpg" alt="Quesillo">
+                        <h3>Quesillo</h3>
+                        <p>Quesillo - Clique para ampliar</p>
                     </div>
                     <div class="sobremesa-item">
-                        <img src="img/tequenos.jpg" alt="Cocada">
+                        <img src="img/tresleches.jpg" alt="Torta Tres Leches">
                         <h3>Torta Tres Leches</h3>
                         <p>Torta Tres Leches - Clique para ampliar.</p>
                     </div>
                     <div class="sobremesa-item">
-                        <img src="img/tequenos.jpg" alt="Cocada">
+                        <img src="img/golfeados.jpg" alt="Golfeado">
                         <h3>Golfeado</h3>
                         <p>Golfeado - Clique para ampliar.</p>
                     </div>
@@ -345,27 +345,73 @@
                     <h2 id="receitas">Compartilhe sua receita</h2>
                     <p>Conhece uma variação de um prato? Envie para a comunidade.</p>
                 </div>
-            </div>
-            <div class="form">
-                <form>
-                    <div class="mb-3">
-                        <label for="" class="form-label">Nome</label>
-                        <input type="text" class="form-control" id="name">
+                <!-- Alteração: organiza o formulário e as receitas de inspiração lado a lado com Flexbox. -->
+                <div class="receitas-layout">
+                    <!-- Alteração: associa os rótulos aos campos e usa identificadores únicos. -->
+                    <div class="form">
+                        <form>
+                            <div class="mb-3">
+                                <label for="recipe-name" class="form-label">Nome</label>
+                                <input type="text" class="form-control" id="recipe-name" name="name">
+                            </div>
+                            <div class="mb-3">
+                                <label for="recipe-email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="recipe-email" name="email">
+                            </div>
+                            <div class="mb-3">
+                                <label for="dish-name" class="form-label">Nome do prato</label>
+                                <input type="text" class="form-control" id="dish-name" name="dish"
+                                    placeholder="Ex: Arepa de camarão">
+                            </div>
+                            <div class="form-field">
+                                <label for="recipe-details" class="form-label">Como preparar</label>
+                                <textarea class="form-control" id="recipe-details" name="details" rows="5"
+                                    placeholder="Conte os ingredientes e o modo de preparo."></textarea>
+                            </div>
+                            <button type="submit" class="btn-solid theme-primary">Enviar</button>
+                        </form>
                     </div>
-                    <div class="mb-3">
-                        <label for="exampleInputEmail1" class="form-label">Email address</label>
-                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-                    </div>
-                    <div class="mb-3">
-                        <label for="" class="form-label">Nome do prato</label>
-                        <input type="text" class="form-control" id="name" placeholder="Ex: Arepa de Camarão">
-                    </div>
-                    <div class="form-field">
-                        <label for="fieldTextarea" class="form-label">Message</label>
-                        <textarea class="form-control" id="fieldTextarea" rows="3"></textarea>
-                    </div>
-                    <button type="submit" class="btn-solid theme-primary">Enviar</button>
-                </form>
+
+                    <!-- Alteração: adiciona pratos venezuelanos com imagens e instruções resumidas. -->
+                    <aside class="receitas-inspiracao" aria-labelledby="inspiracao-title">
+                        <h3 id="inspiracao-title">Inspirações da Venezuela</h3>
+                        <div class="receitas-cards">
+                            <article class="receita-card">
+                                <img src="img/arepa.jpg" alt="Arepas venezuelanas">
+                                <div class="receita-card-conteudo">
+                                    <h4>Arepas</h4>
+                                    <ol>
+                                        <li>Misture farinha de milho pré-cozida, água e sal.</li>
+                                        <li>Modele discos e cozinhe na frigideira até dourar.</li>
+                                        <li>Abra e recheie a gosto.</li>
+                                    </ol>
+                                </div>
+                            </article>
+                            <article class="receita-card">
+                                <img src="img/pabellon_criollo.jpg" alt="Pabellón criollo venezuelano">
+                                <div class="receita-card-conteudo">
+                                    <h4>Pabellón Criollo</h4>
+                                    <ol>
+                                        <li>Cozinhe e desfie a carne com temperos.</li>
+                                        <li>Prepare feijão preto e arroz separadamente.</li>
+                                        <li>Sirva com banana-da-terra frita.</li>
+                                    </ol>
+                                </div>
+                            </article>
+                            <article class="receita-card">
+                                <img src="img/empanadas.jpg" alt="Empanadas venezuelanas">
+                                <div class="receita-card-conteudo">
+                                    <h4>Empanadas</h4>
+                                    <ol>
+                                        <li>Prepare uma massa de farinha de milho com água e sal.</li>
+                                        <li>Recheie, dobre e feche bem as bordas.</li>
+                                        <li>Frite até dourar e sirva quentinha.</li>
+                                    </ol>
+                                </div>
+                            </article>
+                        </div>
+                    </aside>
+                </div>
             </div>
         </section>
     </main>

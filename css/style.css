@@ -571,37 +571,10 @@ header{
     margin-top: 2%;
 }
 
-.sec-ingredientes img {
-    width: 90%;
-    transform: scale(1.05);
-    transition: 1s;
-    opacity: .8;
-    border: 1px solid #FFFFFF;
-}
-
-.sec-ingredientes img:hover,
-.sec-ingredientes img:active {
-    transform: scale(1.15);
-    opacity: 1;
-    border: 2px solid orange;
-}
-
 h2 {
     font-size: 180%;
     text-transform: uppercase;
     font-weight: bold;
-}
-
-.ingredientes {
-    display: flex;
-    gap: 1%;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-.ingrediente-item {
-    flex: 1 1 24%;
-    padding: 1%;
 }
 
 .ingredientes h3 {
@@ -614,16 +587,6 @@ h2 {
 .ingredientes p {
     text-align: justify;
     margin-bottom: 10%;
-}
-
-@media (max-width: 900px) {
-    .ingredientes {
-        gap: 2%;
-    }
-
-    .ingrediente-item {
-        flex: 0 0 48%;
-    }
 }
 
 /*************************************/
@@ -642,36 +605,10 @@ h2 {
     margin-top: 2%;
 }
 
-.sec-bebidas-tipicas img {
-    width: 90%;
-    transform: scale(1.05);
-    transition: 1s;
-    opacity: .8;
-    border: 1px solid #FFFFFF;
-}
-
-.sec-bebidas-tipicas img:hover,
-.sec-ingredientes img:active {
-    transform: scale(1.15);
-    opacity: 1;
-    border: 2px solid #FFFFFF;
-}
-
 h2 {
     font-size: 180%;
     text-transform: uppercase;
     font-weight: bold;
-}
-
-.bebidas {
-    display: flex;
-    gap: 1%;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-div.bebidas>div{
-   padding: 1%;
 }
 
 .bebidas h3 {
@@ -686,21 +623,6 @@ div.bebidas>div{
     margin-bottom: 10%;
 }
 
-@media (max-width: 768px) {
-    .bebidas {
-        gap: 2%;
-    }
-
-    .bebida-item:first-child {
-        flex: 0 0 100%;
-    }
-
-    .bebida-item:nth-child(2),
-    .bebida-item:nth-child(3) {
-        flex: 0 0 48%;
-    }
-}
-
 /*************************************/
 /***** SEÇÃO SOBREMESAS E DOCES ******/
 /*************************************/
@@ -708,6 +630,56 @@ div.bebidas>div{
 .sec-sobremesas {
     padding: 60px 20px;
     background-color: #FFFFFF;
+}
+
+/* Imágenes proporcionales y tarjetas flexibles para las tres secciones */
+.sec-ingredientes img,
+.sec-bebidas-tipicas img,
+.sec-sobremesas img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform .3s ease, opacity .3s ease, border-color .3s ease;
+    opacity: .8;
+    border: 1px solid #FFFFFF;
+}
+
+.sec-ingredientes img:hover,
+.sec-ingredientes img:active,
+.sec-bebidas-tipicas img:hover,
+.sec-bebidas-tipicas img:active,
+.sec-sobremesas img:hover,
+.sec-sobremesas img:active {
+    transform: scale(1.05);
+    opacity: 1;
+    border: 2px solid orange;
+}
+
+.ingredientes,
+.bebidas,
+.sobremesas {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.ingrediente-item,
+.bebida-item,
+.sobremesa-item {
+    flex: 1 1 240px;
+    max-width: 280px;
+    min-width: 0;
+    padding: 1%;
+}
+
+@media (max-width: 900px) {
+    .ingrediente-item,
+    .bebida-item,
+    .sobremesa-item {
+        flex: 0 1 calc(50% - 8px);
+    }
 }
 
 .sec-top {
@@ -718,36 +690,10 @@ div.bebidas>div{
     margin-top: 2%;
 }
 
-.sec-sobremesas img {
-    width: 90%;
-    transform: scale(1.05);
-    transition: 1s;
-    opacity: .8;
-    border: 1px solid #FFFFFF;
-}
-
-.sec-sobremesas img:hover,
-.sec-ingredientes img:active {
-    transform: scale(1.15);
-    opacity: 1;
-    border: 2px solid #FFFFFF;
-}
-
 h2 {
     font-size: 180%;
     text-transform: uppercase;
     font-weight: bold;
-}
-
-.sobremesas {
-    display: flex;
-    gap: 1%;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-div.sobremesas>div{
-   padding: 1%;
 }
 
 .sobremesas h3 {
@@ -771,10 +717,20 @@ div.sobremesas>div{
     color: #FFF;
 }
 
+/* Alteração: separa o formulário das receitas ilustradas com layout flex responsivo. */
+.receitas-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+}
+
 .form {
-    width: 70%; 
-    margin: 0 auto; 
-    padding: 10px;
+    flex: 0 1 380px;
+    min-width: 280px;
+    margin: 0;
+    padding: 24px;
+    background-color: rgba(0, 0, 0, .2);
+    border-radius: 12px;
 }
 
 .form label {
@@ -782,8 +738,73 @@ div.sobremesas>div{
 }
 
 .form button {
-    margin-top: 3%;
-    padding: 1% 5%;
+    margin-top: 16px;
+    padding: 10px 24px;
+}
+
+.receitas-inspiracao {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.receitas-inspiracao h3 {
+    margin-bottom: 16px;
+}
+
+.receitas-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.receita-card {
+    flex: 1 1 200px;
+    min-width: 0;
+    overflow: hidden;
+    color: #222;
+    background-color: #FFF;
+    border-radius: 10px;
+}
+
+.receita-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.receita-card-conteudo {
+    padding: 16px;
+}
+
+.receita-card h4 {
+    margin-bottom: 8px;
+}
+
+.receita-card ol {
+    padding-left: 20px;
+    font-size: .9rem;
+    line-height: 1.5;
+}
+
+.receita-card li + li {
+    margin-top: 6px;
+}
+
+@media (max-width: 900px) {
+    .receitas-layout {
+        flex-direction: column;
+    }
+
+    .form,
+    .receitas-inspiracao {
+        width: 100%;
+        flex-basis: auto;
+    }
+
+    .form {
+        min-width: 0;
+    }
 }
 
 
