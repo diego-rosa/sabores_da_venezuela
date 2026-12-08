@@ -106,16 +106,39 @@ header {
     background-color: #FAF6F0;
     color: #222;
     padding: 60px 20px;
-    min-height: 520px;
     display: flex;
     align-items: center;
     scroll-margin-top: 70px;
 }
 
+.quem-somos-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.galeria-quem-somos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.galeria-quem-somos img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
 .container_quem_somos {
     width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
+    margin: 0;
     padding: 40px;
     border-radius: 12px;
     background-color: #ffffff;
@@ -140,6 +163,10 @@ header {
 @media (max-width: 768px) {
     .quem_somos {
         min-height: auto;
+    }
+
+    .quem-somos-layout {
+        grid-template-columns: 1fr;
     }
 
     .container_quem_somos {
@@ -246,8 +273,15 @@ header {
 .raizes-imagem figcaption {
     font-size: 0.85rem;
     color: #666;
-    margin-top: 10px;
+    margin-top: 12px;
     font-style: italic;
+}
+
+.raizes-imagem-texto {
+    margin: 8px 0 0;
+    color: #555;
+    font-size: 0.9rem;
+    line-height: 1.4;
 }
 
 /* Responsividade para dispositivos móveis */
@@ -868,26 +902,159 @@ h2 {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 60px 20px;
+    padding: 80px 24px;
+    background-color: #FAF6F0;
 }
 
 .sec_depoimento .sec-top {
     text-align: center;
+    margin-bottom: 36px;
 }
 
 .depoimentos {
-    width: 50%;
+    width: 100%;
+    max-width: 1100px;
     display: flex;
-    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
 }
 
-.depoimentos .carousel {
+.lista-depoimentos,
+.form-depoimento {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.lista-depoimentos {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.depoimento-card,
+.form-depoimento {
+    padding: 28px;
+    border: 1px solid #e6dccb;
+    border-radius: 16px;
+    background-color: #fff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.depoimento-usuario {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.avatar-usuario {
+    display: flex;
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #F4E7CE;
+    color: #633d20;
+    font-weight: 700;
+}
+
+.depoimento-usuario h3,
+.form-depoimento h3 {
+    margin: 0;
+    color: #28231e;
+    font-size: 1.15rem;
+}
+
+.depoimento-data {
+    margin: 4px 0 0;
+    color: #746b61;
+    font-size: 0.9rem;
+}
+
+.depoimento-texto {
+    margin: 0;
+    color: #514a43;
+    line-height: 1.7;
+}
+
+.depoimento-imagem {
+    display: block;
     width: 100%;
+    height: 220px;
+    margin-top: 18px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.form-depoimento {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.campo-depoimento {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-depoimento label {
+    color: #3d352d;
+    font-weight: 600;
+}
+
+.campo-depoimento input,
+.campo-depoimento textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d8cbb8;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #28231e;
+    font: inherit;
+}
+
+.campo-depoimento textarea {
+    resize: vertical;
+}
+
+.campo-depoimento input:focus,
+.campo-depoimento textarea:focus {
+    outline: 2px solid #8a542b;
+    outline-offset: 2px;
+}
+
+.btn-enviar-depoimento {
+    align-self: flex-start;
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 8px;
+    background-color: #8a542b;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-enviar-depoimento:hover {
+    background-color: #6d3f20;
 }
 
 @media (max-width: 768px) {
     .depoimentos {
+        flex-direction: column;
+    }
+
+    .lista-depoimentos,
+    .form-depoimento {
         width: 100%;
+    }
+
+    .depoimento-card,
+    .form-depoimento {
+        padding: 22px;
     }
 }
 
