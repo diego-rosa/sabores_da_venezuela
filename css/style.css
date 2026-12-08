@@ -3,18 +3,19 @@
 /*************************************/
 
 /* Zerar os espaçamentos */
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-header{
+header {
     background-color: #F4E7CE;
     position: sticky;
     top: 0;
     z-index: 1000;
 }
+
 /*apartir daqui*/
 
 /*acima fiz alteraçoes*/
@@ -58,14 +59,17 @@ header{
 /* Cabeçalho do menu aberto: separa o título "Menu" e o botão "X" */
 .drawer-header {
     display: flex;
-    justify-content: space-between; /* joga o Menu para a esquerda e o X para a direita */
-    align-items: center;            /* alinha os dois no centro vertical */
+    justify-content: space-between;
+    /* joga o Menu para a esquerda e o X para a direita */
+    align-items: center;
+    /* alinha os dois no centro vertical */
     width: 100%;
-    padding: 1rem 1.25rem;          /* dá o respiro interno para não colar na borda */
+    padding: 1rem 1.25rem;
+    /* dá o respiro interno para não colar na borda */
 }
 
 .hero {
-    background-image: 
+    background-image:
         linear-gradient(rgba(0, 0, 0, .7)),
         url(../css/img/imagem-hero-header.jpg );
     background-size: cover;
@@ -84,7 +88,6 @@ header{
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
     height: 80%;
     width: 50%;
     text-align: justify;
@@ -93,7 +96,55 @@ header{
 }
 
 .container h1 {
-    text-align:start;
+    text-align: start;
+}
+
+/*************************************/
+/***** SEÇÃO QUEM SOMOS *******/
+/*************************************/
+.quem_somos {
+    background-color: #FAF6F0;
+    color: #222;
+    padding: 60px 20px;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    scroll-margin-top: 70px;
+}
+
+.container_quem_somos {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    border: 1px solid #e6dccb;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.quem_somos h2 {
+    font-size: 2rem;
+    color: #222;
+    margin-bottom: 18px;
+}
+
+.quem_somos p {
+    font-size: 1.05rem;
+    color: #555;
+    line-height: 1.65;
+    margin-bottom: 16px;
+    text-align: justify;
+}
+
+@media (max-width: 768px) {
+    .quem_somos {
+        min-height: auto;
+    }
+
+    .container_quem_somos {
+        padding: 28px 20px;
+    }
 }
 
 /*************************************/
@@ -102,6 +153,7 @@ header{
 #raizes {
     background-color: #F4E7CE;
 }
+
 .raizes {
     padding: 60px 20px;
     background-color: #f8f9fa;
@@ -126,7 +178,7 @@ header{
     margin-bottom: 15px;
 }
 
-.raizes-conteudo > p {
+.raizes-conteudo>p {
     font-size: 1.05rem;
     color: #555;
     line-height: 1.6;
@@ -427,7 +479,7 @@ header{
     justify-content: center;
     font-size: 0.85rem;
     font-weight: bold;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 .custom-control:hover .control-box {
@@ -560,7 +612,7 @@ header{
 
 .sec-ingredientes {
     padding: 60px 20px;
-    background-color: #888;
+    background-color: #f8f9fa;
 }
 
 .sec-top {
@@ -675,6 +727,7 @@ h2 {
 }
 
 @media (max-width: 900px) {
+
     .ingrediente-item,
     .bebida-item,
     .sobremesa-item {
@@ -699,7 +752,7 @@ h2 {
 .sobremesas h3 {
     text-transform: uppercase;
     font-weight: 300;
-    margin-top: 10%;
+    margin: 10% 0;
     text-align: center;
 }
 
@@ -787,7 +840,7 @@ h2 {
     line-height: 1.5;
 }
 
-.receita-card li + li {
+.receita-card li+li {
     margin-top: 6px;
 }
 
@@ -807,268 +860,298 @@ h2 {
     }
 }
 
+/*************************************/
+/***** SEÇÃO DEPOIMENTOS****** *******/
+/*************************************/
+
+.sec_depoimento {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.sec_depoimento .sec-top {
+    text-align: center;
+}
+
+.depoimentos {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.depoimentos .carousel {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .depoimentos {
+        width: 100%;
+    }
+}
 
 /*************************************/
 /************* FOOTER ****************/
 /*************************************/
 footer {
-  background: radial-gradient(circle at top right, #2a2015 0%, #0e0e11 60%);
-  color: #f4f4f5;
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  border-top: 2px solid rgba(245, 176, 65, 0.35);
-  padding: 64px 24px 28px;
+    background: radial-gradient(circle at top right, #2a2015 0%, #0e0e11 60%);
+    color: #f4f4f5;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    border-top: 2px solid rgba(245, 176, 65, 0.35);
+    padding: 64px 24px 28px;
 }
 
 .footer-container {
-  max-width: 1140px;
-  margin: 0 auto;
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  flex-wrap: wrap;
-  gap: 40px;
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
 }
 
 .footer-info {
-  flex: 1.5 1 320px;
+    flex: 1.5 1 320px;
 }
 
 /* Coluna Esquerda */
 .footer-brand {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 14px;
 }
 
 .footer-logo {
-  width: 70px;
-  height: 70px;
-  object-fit: contain;
-  flex-shrink: 0;
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    flex-shrink: 0;
 }
 
 .footer-titulo {
-  font-size: clamp(1.5rem, 2.5vw, 2.1rem);
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  line-height: 1.1;
-  margin: 0;
+    font-size: clamp(1.5rem, 2.5vw, 2.1rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin: 0;
 }
 
 .footer-descricao {
-  color: #a1a1aa;
-  font-size: 0.95rem;
-  line-height: 1.6;
-  max-width: 480px;
-  margin-bottom: 28px;
+    color: #a1a1aa;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 480px;
+    margin-bottom: 28px;
 }
 
 .footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px 36px;
-  padding-top: 24px;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px 36px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .footer-links h4 {
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: #f5b041;
-  margin-bottom: 12px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #f5b041;
+    margin-bottom: 12px;
 }
 
 .footer-links ul {
-  list-style: none;
-  padding-left: 0;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
 .footer-links a {
-  color: #a1a1aa;
-  text-decoration: none;
-  font-size: 0.92rem;
-  transition: color 0.2s ease, transform 0.2s ease;
-  display: inline-block;
+    color: #a1a1aa;
+    text-decoration: none;
+    font-size: 0.92rem;
+    transition: color 0.2s ease, transform 0.2s ease;
+    display: inline-block;
 }
 
 .footer-links a:hover {
-  color: #f5b041;
-  transform: translateX(3px);
+    color: #f5b041;
+    transform: translateX(3px);
 }
 
 /* Card do Formulário */
 .footer_form {
-  flex: 1.1 1 280px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 16px;
-  padding: 24px;
-  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.35);
+    flex: 1.1 1 280px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.35);
 }
 
 .footer_form .form-label {
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: #d4d4d8;
-  margin-bottom: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #d4d4d8;
+    margin-bottom: 6px;
 }
 
 .footer_form .form-control {
-  background: #09090b;
-  border: 1px solid #27272a;
-  border-radius: 10px;
-  color: #fafafa;
-  font-size: 0.95rem;
-  padding: 10px 14px;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    background: #09090b;
+    border: 1px solid #27272a;
+    border-radius: 10px;
+    color: #fafafa;
+    font-size: 0.95rem;
+    padding: 10px 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .footer_form .form-control::placeholder {
-  color: #6b7280;
+    color: #6b7280;
 }
 
 .footer_form .form-control:focus {
-  background: #09090b;
-  color: #fafafa;
-  border-color: #f5b041;
-  box-shadow: 0 0 0 3px rgba(245, 176, 65, 0.18);
+    background: #09090b;
+    color: #fafafa;
+    border-color: #f5b041;
+    box-shadow: 0 0 0 3px rgba(245, 176, 65, 0.18);
 }
 
 /* Botão Principal */
 .btn-assinar {
-  width: 100%;
-  margin-top: 8px;
-  padding: 11px 16px;
-  background: #f5b041;
-  color: #111111;
-  font-size: 0.95rem;
-  font-weight: 700;
-  border: none;
-  border-radius: 10px;
-  cursor: pointer;
-  transition: background 0.2s ease, transform 0.15s ease;
+    width: 100%;
+    margin-top: 8px;
+    padding: 11px 16px;
+    background: #f5b041;
+    color: #111111;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease;
 }
 
 .btn-assinar:hover {
-  background: #f7be63;
-  transform: translateY(-1px);
+    background: #f7be63;
+    transform: translateY(-1px);
 }
 
 .btn-assinar:active {
-  transform: translateY(0);
+    transform: translateY(0);
 }
 
 /* Barra Inferior */
 .footer-bottom {
-  max-width: 1140px;
-  margin: 48px auto 0;
-  padding-top: 24px;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  font-size: 0.85rem;
-  color: #71717a;
+    max-width: 1140px;
+    margin: 48px auto 0;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.85rem;
+    color: #71717a;
 }
 
 .footer-bottom p {
-  margin: 0;
+    margin: 0;
 }
 
 .footer_social {
-  flex: 0.7 1 180px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
+    flex: 0.7 1 180px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
 }
 
 .footer_social h4 {
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: #f5b041;
-  margin: 0;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #f5b041;
+    margin: 0;
 }
 
 .footer_social .social_item {
-  display: flex;
-  align-items: center;
-  gap: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
 .footer_social .social_item a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  text-decoration: none;
-  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-decoration: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
 }
 
 .footer_social .social_item a:hover {
-  border-color: #f5b041;
-  background: rgba(245, 176, 65, 0.12);
-  transform: translateY(-2px);
+    border-color: #f5b041;
+    background: rgba(245, 176, 65, 0.12);
+    transform: translateY(-2px);
 }
 
 .footer_social .social_item img {
-  width: 24px;
-  height: 24px;
-  object-fit: contain;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
 }
 
 /* Responsividade para Tablet e Mobile */
 @media (max-width: 900px) {
-  .footer-container {
-    gap: 36px;
-  }
+    .footer-container {
+        gap: 36px;
+    }
 
-  .footer-info,
-  .footer_form {
-    flex: 1 1 calc(50% - 18px);
-  }
+    .footer-info,
+    .footer_form {
+        flex: 1 1 calc(50% - 18px);
+    }
 
-  .footer_social {
-    flex: 1 1 100%;
-  }
+    .footer_social {
+        flex: 1 1 100%;
+    }
 
-  .footer-descricao {
-    margin-bottom: 24px;
-  }
+    .footer-descricao {
+        margin-bottom: 24px;
+    }
 }
 
 @media (max-width: 600px) {
-  .footer-container {
-    flex-direction: column;
-    gap: 32px;
-  }
+    .footer-container {
+        flex-direction: column;
+        gap: 32px;
+    }
 
-  .footer-info,
-  .footer_form,
-  .footer_social {
-    flex: 1 1 100%;
-    width: 100%;
-  }
+    .footer-info,
+    .footer_form,
+    .footer_social {
+        flex: 1 1 100%;
+        width: 100%;
+    }
 
-  .footer-links {
-    gap: 24px 28px;
-  }
+    .footer-links {
+        gap: 24px 28px;
+    }
 
-  .footer-bottom {
-    flex-direction: column;
-    justify-content: center;
-    text-align: center;
-  }
+    .footer-bottom {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
 }
